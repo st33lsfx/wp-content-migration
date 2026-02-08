@@ -1,0 +1,90 @@
+{
+    "data": {
+        "exchange": "binance",
+        "symbol": "BTC/USDT",
+        "market_type": "future",
+        "timeframe": "15m",
+        "lookback_days": 365,
+        "data_dir": "data"
+    },
+    "vwap": {
+        "session_reset_hour_utc": 0,
+        "dev_1": 1.0,
+        "dev_2": 2.0,
+        "dev_3": 3.0,
+        "slope_period": 20,
+        "slope_trend_threshold": 0.0002
+    },
+    "volume_profile": {
+        "lookback_bars": 96,
+        "num_bins": 50,
+        "value_area_pct": 0.70,
+        "volume_spike_multiplier": 2.0,
+        "volume_avg_period": 20,
+        "hvn_threshold": 0.7,
+        "lvn_threshold": 0.3
+    },
+    "regime": {
+        "adx_period": 14,
+        "adx_trend_threshold": 25.0,
+        "volatility_period": 20,
+        "bb_width_ranging_threshold": 0.03,
+        "bb_width_trending_threshold": 0.06,
+        "regime_smoothing_bars": 4
+    },
+    "entry": {
+        "mr_long_dev": 1.0,
+        "mr_short_dev": 1.0,
+        "mr_vp_proximity_pct": 0.005,
+        "mr_volume_confirm": 1.2,
+        "bo_volume_surge": 2.0,
+        "bo_confirm_bars": 2,
+        "bo_require_vwap_slope": true,
+        "min_bars_between_trades": 4,
+        "max_positions": 1
+    },
+    "risk": {
+        "initial_capital": 10000.0,
+        "risk_per_trade_pct": 0.01,
+        "max_risk_per_trade_pct": 0.02,
+        "max_position_pct": 0.25,
+        "max_leverage": 5.0,
+        "atr_period": 14,
+        "sl_atr_multiplier": 2.0,
+        "tp_atr_multiplier": 3.0,
+        "trailing_stop_enabled": true,
+        "trailing_stop_activation_atr": 1.5,
+        "trailing_stop_distance_atr": 1.0,
+        "max_daily_loss_pct": 0.03,
+        "max_daily_trades": 10,
+        "max_drawdown_pct": 0.15,
+        "drawdown_cooldown_hours": 24
+    },
+    "backtest": {
+        "maker_fee_pct": 0.0002,
+        "taker_fee_pct": 0.0004,
+        "slippage_pct": 0.0001,
+        "wfo_train_months": 6,
+        "wfo_test_months": 2,
+        "wfo_step_months": 2,
+        "mc_simulations": 1000,
+        "mc_confidence_level": 0.95,
+        "optimization_metric": "sharpe_ratio",
+        "optimization_method": "differential_evolution"
+    },
+    "execution": {
+        "mode": "paper",
+        "api_key": "",
+        "api_secret": "",
+        "order_type": "limit",
+        "limit_offset_pct": 0.0001,
+        "order_timeout_seconds": 30,
+        "webhook_enabled": false,
+        "webhook_url": "",
+        "log_level": "INFO",
+        "log_file": "trading_bot.log",
+        "tv_alerts_enabled": false,
+        "tv_webhook_url": ""
+    },
+    "_comment": "IMPORTANT: Never commit real API keys. Use environment variables instead."
+}

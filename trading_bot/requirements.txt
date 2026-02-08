@@ -1,0 +1,19 @@
+# Adaptive VWAP + Volume Profile Trading System
+# Core dependencies
+
+# Exchange connectivity
+ccxt>=4.0.0
+
+# Data processing
+numpy>=1.24.0
+pandas>=2.0.0
+pyarrow>=12.0.0  # For parquet support
+
+# Optimization
+scipy>=1.10.0
+
+# HTTP for webhooks
+requests>=2.28.0
+
+# Optional: plotting (for local analysis)
+# matplotlib>=3.7.0

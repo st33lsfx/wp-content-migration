@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Trading bot
+trading_bot/data/
+trading_bot/data/**
+*.parquet
+trader_state.json
+trading_bot.log
+backtest_results.log
+__pycache__/
+*.pyc
+.pytest_cache/
