@@ -1,0 +1,288 @@
+/**
+ * WP Content Migration - Admin Styles
+ */
+
+.wpcm-wrap {
+  max-width: 1200px;
+}
+
+.wpcm-card {
+  background: #fff;
+  border: 1px solid #ccd0d4;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.wpcm-card h2 {
+  margin-top: 0;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #eee;
+  color: #1e1e1e;
+}
+
+.wpcm-card h3 {
+  color: #1e1e1e;
+  margin-top: 24px;
+}
+
+/* Import Section */
+.wpcm-import-section {
+  margin-bottom: 24px;
+}
+
+.wpcm-import-section label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #1e1e1e;
+}
+
+.wpcm-import-section textarea {
+  width: 100%;
+  min-height: 200px;
+  font-family: "Monaco", "Consolas", monospace;
+  font-size: 12px;
+  line-height: 1.5;
+  padding: 12px;
+  border: 1px solid #8c8f94;
+  border-radius: 4px;
+  resize: vertical;
+  margin-bottom: 12px;
+}
+
+.wpcm-import-section textarea:focus {
+  border-color: #2271b1;
+  box-shadow: 0 0 0 1px #2271b1;
+  outline: none;
+}
+
+/* Preview */
+.wpcm-preview {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #eee;
+}
+
+#wpcm-preview-content {
+  background: #f6f7f7;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 16px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.wpcm-page-item {
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.wpcm-page-item:last-child {
+  margin-bottom: 0;
+}
+
+.wpcm-page-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e1e1e;
+  margin: 0 0 8px 0;
+}
+
+.wpcm-page-slug {
+  font-size: 12px;
+  color: #757575;
+  font-family: monospace;
+}
+
+.wpcm-blocks-list {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #eee;
+}
+
+.wpcm-block-item {
+  display: inline-flex;
+  align-items: center;
+  background: #e7e8ea;
+  border-radius: 4px;
+  padding: 4px 10px;
+  margin: 4px 4px 4px 0;
+  font-size: 12px;
+}
+
+.wpcm-block-type {
+  font-weight: 600;
+  color: #6b48ff;
+}
+
+.wpcm-block-name {
+  color: #757575;
+  margin-left: 8px;
+}
+
+/* Import Options */
+.wpcm-import-options {
+  background: #f6f7f7;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.wpcm-import-options h4 {
+  margin: 0 0 12px 0;
+  color: #1e1e1e;
+}
+
+.wpcm-import-options label {
+  display: block;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.wpcm-import-options input[type="checkbox"],
+.wpcm-import-options input[type="radio"] {
+  margin-right: 8px;
+}
+
+/* Progress */
+.wpcm-progress {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #eee;
+}
+
+.wpcm-progress-bar {
+  background: #dcdcde;
+  border-radius: 4px;
+  height: 24px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.wpcm-progress-bar-inner {
+  background: linear-gradient(90deg, #2271b1 0%, #135e96 100%);
+  height: 100%;
+  transition: width 0.3s ease;
+  border-radius: 4px;
+}
+
+#wpcm-progress-text {
+  font-size: 14px;
+  color: #1e1e1e;
+  margin-bottom: 12px;
+}
+
+#wpcm-progress-log {
+  background: #1e1e1e;
+  color: #50fa7b;
+  font-family: "Monaco", "Consolas", monospace;
+  font-size: 12px;
+  padding: 12px;
+  border-radius: 4px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+#wpcm-progress-log .log-entry {
+  margin-bottom: 4px;
+}
+
+#wpcm-progress-log .log-entry.error {
+  color: #ff5555;
+}
+
+#wpcm-progress-log .log-entry.success {
+  color: #50fa7b;
+}
+
+/* Result */
+.wpcm-result {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #eee;
+}
+
+.wpcm-result-success {
+  background: #edfaef;
+  border: 1px solid #46b450;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.wpcm-result-errors {
+  background: #fcf0f1;
+  border: 1px solid #d63638;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.wpcm-created-page {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.wpcm-created-page:last-child {
+  border-bottom: none;
+}
+
+.wpcm-created-page-title {
+  font-weight: 600;
+}
+
+.wpcm-created-page-actions a {
+  margin-left: 8px;
+}
+
+/* Help */
+.wpcm-help ol {
+  margin-left: 20px;
+}
+
+.wpcm-help li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+/* Buttons */
+.button-hero {
+  font-size: 16px !important;
+  padding: 12px 24px !important;
+  height: auto !important;
+}
+
+/* Loading state */
+.wpcm-loading {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.wpcm-loading::after {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #fff;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: wpcm-spin 0.8s linear infinite;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+@keyframes wpcm-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
